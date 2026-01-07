@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S_Sreenandan // Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Optional: Google Fonts link can be added here -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Fira+Code:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            // https://dashboard.emailjs.com/admin/account
+            emailjs.init('pTwg_3y03VAIzF0oZ');
+        })();
+    </script>
+</head>
+
+<body>
+    <canvas id="canvas1"></canvas>
+    <div class="scanlines"></div>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo glitch" data-text="<S_SREENANDAN />">
+                <S_SREENANDAN />
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">/about</a></li>
+                <li><a href="#work">/work</a></li>
+                <li><a href="#research">/research</a></li>
+                <li><a href="#contact">/contact</a></li>
+            </ul>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <p class="text-green">> Initializing connection...</p>
+            <h1 class="glitch" data-text="S SREENANDAN">S SREENANDAN</h1>
+            <div class="typewriter" id="typing-effect">AI | Machine_Learning | Cybersecurity</div>
+            <a href="#projects" class="btn">EXECUTE_WIDGETS()</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="reveal">
+            <h2 class="section-title">IDENTITY</h2>
+            <div class="about-content">
+
+                <div class="bio">
+                    <p class="text-dim">>> Accessing confidential files...</p>
+                    <br>
+                    <p>Identity: <strong>S Sreenandan</strong>.</p>
+                    <br>
+                    <p>I am a Computer Science Engineering student currently learning programming, cybersecurity, AI/ML,
+                        and web development. I am building a strong foundation through coursework, self-learning, and
+                        hands-on practice, with a focus on understanding core concepts and real-world applications. I am
+                        motivated to continuously improve my skills and grow as a software engineer.</p>
+
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h4 class="text-green">LOC_WRITTEN</h4>
+                            <p>1,048,576+</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="text-green">VULNERABILITIES</h4>
+                            <p>PATCHED</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="text-green">SYSTEM_UPTIME</h4>
+                            <p>99.99%</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="text-green">CAFFEINE</h4>
+                            <p>CRITICAL_LEVELS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work" class="reveal">
+            <h2 class="section-title">WORK</h2>
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <h3>Java_Calculator</h3>
+                    <p class="text-dim">A comprehensive arithmetic calculator application built to handle various
+                        mathematical operations with precision.</p>
+                    <div class="tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">GUI</span>
+                        <span class="tag">Algorithms</span>
+                    </div>
+                    <a href="#" class="btn" style="margin-top:1rem; font-size:0.8rem;">VIEW_SOURCE</a>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <h3>C_Keylogger</h3>
+                    <p class="text-dim">A low-level system utility that records keystrokes, demonstrating concepts of
+                        input handling and security monitoring.</p>
+                    <div class="tags">
+                        <span class="tag">C</span>
+                        <span class="tag">System Programming</span>
+                        <span class="tag">Security</span>
+                    </div>
+                    <a href="#" class="btn" style="margin-top:1rem; font-size:0.8rem;">VIEW_SOURCE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="reveal">
+            <h2 class="section-title">RESEARCH</h2>
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span style="margin-left:auto; color:#666; font-size:0.8rem;">user@mainframe:~</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="skill-row">
+                        <span class="cmd">user@cyber:~$</span> run skill_check --target=languages
+                    </div>
+                    <div class="skill-row val">
+                        [SUCCESS] Python, C++, JavaScript, SQL, Bash
+                    </div>
+                    <br>
+                    <div class="skill-row">
+                        <span class="cmd">user@cyber:~$</span> run skill_check --target=security
+                    </div>
+                    <div class="skill-row val">
+                        [SUCCESS] Penetration Testing, Malware Analysis, Cryptography, Forensics
+                    </div>
+                    <br>
+                    <div class="skill-row">
+                        <span class="cmd">user@cyber:~$</span> run skill_check --target=ai-ml
+                    </div>
+                    <div class="skill-row val">
+                        [SUCCESS] PyTorch, Scikit-learn, Neural Networks, Computer Vision
+                    </div>
+                    <br>
+                    <div class="skill-row">
+                        <span class="cmd">user@cyber:~$</span> <span class="text-green" id="cursor">_</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="reveal">
+            <h2 class="section-title">CONTACT</h2>
+            <p style="margin-bottom:1rem;">Send encrypted transmission below.</p>
+            <form id="contact-form">
+                <div class="input-group">
+                    <label>NAME:</label>
+                    <input type="text" name="name" placeholder="Enter your name">
+                </div>
+
+                <div class="input-group">
+                    <label>SENDER_EMAIL:</label>
+                    <input type="email" name="sender_email" placeholder="Your email address">
+                </div>
+                <div class="input-group">
+                    <label>MESSAGE:</label>
+                    <textarea name="message" rows="5" placeholder="Enter message..."></textarea>
+                </div>
+                <button type="submit" class="btn">SEND_PACKET</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 All rights reserved to S Sreenandan</p>
+        </footer>
+    </div>
+
+
+    <script>
+        const texts = ["AI", "ML", "Cybersecurity"];
+        let count = 0;
+        let index = 0;
+        let currentText = "";
+        let letter = "";
+        let isDeleting = false;
+
+        (function type() {
+            if (count === texts.length) {
+                count = 0;
+            }
+            currentText = texts[count];
+
+            if (isDeleting) {
+                letter = currentText.slice(0, --index);
+            } else {
+                letter = currentText.slice(0, ++index);
+            }
+
+            document.getElementById('typing-effect').textContent = letter;
+
+            let typeSpeed = 100;
+
+            if (isDeleting) {
+                typeSpeed /= 2;
+            }
+
+            if (!isDeleting && letter.length === currentText.length) {
+                typeSpeed = 2000; // Pause at end
+                isDeleting = true;
+            } else if (isDeleting && letter.length === 0) {
+                isDeleting = false;
+                count++;
+                typeSpeed = 500; // Pause before new word
+            }
+
+            setTimeout(type, typeSpeed);
+        })();
+
+        // Scroll Reveal
+        window.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            reveals.forEach(reveal => {
+                observer.observe(reveal);
+            });
+        });
+
+        // EmailJS Integration
+        document.getElementById('contact-form').addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            // these IDs from the previous steps
+            const serviceID = 'service_kbq8pjl';
+            const templateID = 'template_9r9opgq';
+
+            emailjs.sendForm(serviceID, templateID, this)
+                .then(() => {
+                    alert('TRANSMISSION SUCCESSFUL');
+                }, (err) => {
+                    alert('TRANSMISSION FAILED: ' + JSON.stringify(err));
+                });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,558 @@
+/* Hacker Theme CSS */
+:root {
+    --bg-color: #050505;
+    --terminal-green: #00ff41;
+    --terminal-dim: #008f11;
+    --text-color: #e0e0e0;
+    --glitch-color: #ff00ff;
+    --font-stack: 'Courier Prime', 'Courier New', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-stack);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border: 1px solid var(--terminal-dim);
+}
+
+/* Typography Utils */
+.text-green {
+    color: var(--terminal-green);
+}
+
+.text-dim {
+    color: var(--terminal-dim);
+}
+
+a {
+    text-decoration: none;
+    color: var(--terminal-green);
+    transition: 0.3s;
+}
+
+/* Background Canvas Removed */
+
+a:hover {
+    text-shadow: 0 0 8px var(--terminal-green);
+}
+
+/* Layout - Container */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Header / Nav */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    /* border-bottom: 1px solid var(--terminal-dim); */
+    margin-bottom: 40px;
+    position: relative;
+    /* top: 0; Removed for static header */
+    background: transparent;
+    /* z-index: 100; Removed */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: relative;
+    color: var(--terminal-green);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a::before {
+    content: '> ';
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.nav-links li a:hover::before {
+    opacity: 1;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    text-shadow: 0 0 5px var(--terminal-green);
+}
+
+.typewriter {
+    display: inline-block;
+    border-right: 2px solid var(--terminal-green);
+    white-space: nowrap;
+    overflow: hidden;
+    animation: blink 0.75s step-end infinite;
+    font-size: 1.5rem;
+    color: var(--terminal-green);
+    max-width: 100%;
+    vertical-align: bottom;
+    /* Aligns correctly with other inline elements if any */
+}
+
+@keyframes blink {
+
+    from,
+    to {
+        border-color: transparent
+    }
+
+    50% {
+        border-color: var(--terminal-green);
+    }
+}
+
+#cursor {
+    animation: blink-text 1s step-end infinite;
+}
+
+@keyframes blink-text {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 10px 20px;
+    border: 1px solid var(--terminal-dim);
+    color: var(--text-color);
+    font-weight: normal;
+    cursor: pointer;
+    background: transparent;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    background: var(--terminal-green);
+    color: var(--bg-color);
+    box-shadow: 0 0 15px var(--terminal-green);
+}
+
+/* Section Styling */
+section {
+    padding: 4rem 0;
+    /* border-top: 1px dashed var(--terminal-dim); */
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--text-color);
+    display: inline-block;
+    /* border-bottom: 2px solid var(--terminal-dim); */
+    font-weight: 300;
+    letter-spacing: 4px;
+}
+
+/* About Grid */
+.about-content {
+    display: block;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.profile-pic-container {
+    border: 2px solid var(--terminal-green);
+    padding: 5px;
+    position: relative;
+}
+
+.profile-pic-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(0deg,
+            rgba(0, 255, 65, 0.1) 0px,
+            rgba(0, 255, 65, 0.1) 1px,
+            transparent 1px,
+            transparent 2px);
+    pointer-events: none;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.stat-item {
+    background: #111;
+    padding: 10px;
+    border-left: 3px solid var(--terminal-green);
+}
+
+/* Projects */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    border: 1px solid #1a1a1a;
+    padding: 1.5rem;
+    transition: 0.3s;
+    background: #0a0a0a;
+}
+
+.project-card:hover {
+    border-color: var(--terminal-green);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 255, 65, 0.2);
+}
+
+.project-card h3 {
+    color: var(--terminal-green);
+    margin-bottom: 1rem;
+}
+
+.tags {
+    display: flex;
+    gap: 10px;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.tag {
+    font-size: 0.8rem;
+    border: 1px solid var(--terminal-dim);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+/* Skills Terminal */
+.terminal-window {
+    background: #111;
+    border: 1px solid var(--terminal-dim);
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.terminal-header {
+    background: #222;
+    padding: 5px 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.red {
+    background: #ff5f56;
+}
+
+.yellow {
+    background: #ffbd2e;
+}
+
+.green {
+    background: #27c93f;
+}
+
+.terminal-body {
+    padding: 1rem;
+    font-family: 'Courier New', monospace;
+}
+
+.skill-row {
+    margin-bottom: 5px;
+}
+
+.cmd {
+    color: var(--terminal-green);
+}
+
+.val {
+    color: #fff;
+}
+
+/* Contact */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    margin-bottom: 5px;
+    color: var(--terminal-dim);
+}
+
+input,
+textarea {
+    background: transparent;
+    border: 1px solid var(--terminal-dim);
+    padding: 10px;
+    color: var(--terminal-green);
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--terminal-green);
+    box-shadow: 0 0 5px var(--terminal-dim);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+    border-top: 1px solid var(--terminal-dim);
+    font-size: 0.9rem;
+    color: var(--terminal-dim);
+}
+
+/* Glitch Animation */
+.glitch {
+    position: relative;
+}
+
+.glitch::before,
+.glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--bg-color);
+}
+
+.glitch::before {
+    left: 2px;
+    text-shadow: -1px 0 red;
+    clip: rect(24px, 550px, 90px, 0);
+    animation: glitch-anim-2 3s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+    left: -2px;
+    text-shadow: -1px 0 blue;
+    clip: rect(85px, 550px, 140px, 0);
+    animation: glitch-anim 2.5s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-anim {
+    0% {
+        clip: rect(106px, 9999px, 81px, 0);
+    }
+
+    20% {
+        clip: rect(12px, 9999px, 11px, 0);
+    }
+
+    40% {
+        clip: rect(69px, 9999px, 98px, 0);
+    }
+
+    60% {
+        clip: rect(32px, 9999px, 56px, 0);
+    }
+
+    80% {
+        clip: rect(61px, 9999px, 93px, 0);
+    }
+
+    100% {
+        clip: rect(28px, 9999px, 5px, 0);
+    }
+}
+
+@keyframes glitch-anim-2 {
+    0% {
+        clip: rect(65px, 9999px, 100px, 0);
+    }
+
+    20% {
+        clip: rect(82px, 9999px, 3px, 0);
+    }
+
+    40% {
+        clip: rect(3px, 9999px, 20px, 0);
+    }
+
+    60% {
+        clip: rect(98px, 9999px, 5px, 0);
+    }
+
+    80% {
+        clip: rect(22px, 9999px, 92px, 0);
+    }
+
+    100% {
+        clip: rect(54px, 9999px, 45px, 0);
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    /* Header adjustments */
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+        margin-bottom: 2rem;
+        background: rgba(5, 5, 5, 0.98);
+        padding: 10px 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        font-size: 0.9rem;
+    }
+
+    /* Hero adjustments */
+    .hero {
+        align-items: center;
+        text-align: center;
+        height: auto;
+        min-height: 80vh;
+        padding-top: 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .typewriter {
+        font-size: 1rem;
+        white-space: normal;
+        border: none;
+        animation: none;
+    }
+
+    /* Layout adjustments */
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .terminal-body {
+        font-size: 0.85rem;
+        padding: 0.5rem;
+    }
+}
+
+/* Scanline Effect */
+.scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to bottom,
+            rgba(255, 255, 255, 0),
+            rgba(255, 255, 255, 0) 50%,
+            rgba(0, 0, 0, 0.2) 50%,
+            rgba(0, 0, 0, 0.2));
+    background-size: 100% 4px;
+    pointer-events: none;
+    z-index: 999;
+    opacity: 0.6;
+}
+
+/* Scroll Reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#canvas1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: transparent;
+    /* Use transparent so the body background shows through if needed, or set to black */
+}
